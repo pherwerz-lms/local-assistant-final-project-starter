@@ -1,0 +1,13 @@
+[project]
+name = "shop-assistant"
+version = "0.1.0"
+description = "Local AI assistants: final project. Shopdesk, the small product that the assistant works in."
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
